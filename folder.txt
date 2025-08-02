@@ -1,0 +1,22 @@
+// === Folder Structure ===
+// 
+// library-management-system/
+// ├── backend/
+// │   ├── controllers/
+// │   │   └── bookController.js
+// │   ├── models/
+// │   │   └── Book.js
+// │   ├── routes/
+// │   │   └── books.js
+// │   ├── uploads/
+// │   ├── .env
+// │   └── server.js
+// └── frontend/
+//     ├── public/
+//     ├── src/
+//     │   ├── components/
+//     │   │   └── BookList.jsx
+//     │   │   └── AddBookForm.jsx
+//     │   ├── App.jsx
+//     │   └── main.jsx
+//     └── vite.config.js
